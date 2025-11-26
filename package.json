@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.10",
+    "tailwindcss": "^4.1.10"
+  },
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "serve": "live-server --open=./index.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.0"
+  }
+}

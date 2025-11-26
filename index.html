@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white"> 
+  <header class="p-4 text-6xl font-bold text-center bg-gray-800">🎬 Movie Database</header>
+
+  <div class="flex justify-center mt-6">
+      <input id="search-input" type="text" placeholder="Search for a movie..." 
+              class="w-80 p-2 bg-white rounded-l-md text-black" />
+      <button id="search-button" 
+              class="bg-blue-600 hover:bg-blue-700 px-4 rounded-r-md">Search</button>
+    </div>
+
+  <main id="main-content" class="p-4">
+    <!-- <div id="movie-section" class="flex overflow-x-auto space-x-4"> -->
+      <div id="movie-section" class="grid grid-cols-[repeat(auto-fill,minmax(200px,1fr))] gap-4">
+      <!-- Movie cards go here -->
+    </div>
+  </main>
+
+  <!-- Movie Details Modal -->
+  <div id="movie-modal" class="hidden fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50">
+    <div class="bg-gray-800 rounded-lg max-w-md w-full p-6 relative">
+      <button id="close-modal" class="absolute top-3 right-3 text-gray-400 hover:text-white text-2xl">&times;</button>
+      <div id="modal-content">
+        <!-- Movie details will be injected here -->
+      </div>
+    </div>
+  </div>
+  
+  <link href="src/output.css" rel="stylesheet">
+  <script src="src/main.js"></script>
+</body>
+</html>
